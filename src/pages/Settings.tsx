@@ -1,0 +1,2 @@
+import { Card } from '@/components/ui/card'
+export default function Settings(){ return (<Card><div className="font-semibold mb-2">الإعدادات</div><div className="text-sm">إعدادات العملة، المراكز، التكاملات، الأدوار… (Placeholder)</div></Card>) }

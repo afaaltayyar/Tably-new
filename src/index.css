@@ -1,0 +1,11 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --radius: 1rem; }
+* { font-variant-numeric: tabular-nums; }
+.card { @apply bg-white rounded-2xl shadow p-4; }
+.muted { @apply text-slate-500; }
+.kpi { @apply flex flex-col gap-1; }
+.kpi .label { @apply text-sm muted; }
+.kpi .value { @apply text-2xl font-semibold; }
+.kpi .sub { @apply text-xs muted; }
+.btn { @apply inline-flex items-center justify-center rounded-2xl px-4 py-2 bg-accent text-white hover:opacity-90 transition; }
+.btn-outline { @apply inline-flex items-center justify-center rounded-2xl px-4 py-2 border border-slate-300 hover:bg-slate-50; }
